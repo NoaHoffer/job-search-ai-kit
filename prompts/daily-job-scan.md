@@ -20,7 +20,7 @@ Every morning, find new job openings for me and score them.
 **Rules**
 1. Only add an opening if it's live on the employer's own careers site or applicant tracking system. Use that URL and check that it loads.
 2. Skip anything already in my tracker. Re-check the openings already listed and mark ones taken down as "Closed" with the date.
-3. Score each new opening against my CV [attached / in my cv-tailoring skill] with this scale: 80%+ apply today; 60 to 75% apply, gaps named; 40 to 55% stretch; under 40% skip. Add a one-line "Why".
+3. Score each new opening against my CV [attached / in my cv-tailoring skill] with this scale: 80%+ apply today; 50 to 75% apply, gaps named; under 50% skip. Add a one-line "Why".
 4. If I've given you a list of my connections, name anyone who works at that company as a possible referral. Never message anyone.
 
 **Output**

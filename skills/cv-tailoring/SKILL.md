@@ -35,10 +35,9 @@ Lead with the percentage and a one-line verdict. Then:
 - **Practical notes**: location, days in office, seniority mismatch, salary band if stated, industry.
 
 Calibration:
-- **80%+**: apply today.
-- **60 to 75%**: apply, with the gaps named.
-- **40 to 55%**: a stretch; explain the trade-off.
-- **Under 40%**: advise skipping, and say what to do instead.
+- **80%+**: apply today, with a tailored CV and a warm path in.
+- **50 to 75%**: apply, and name the gaps so I can prepare for them before the interview does.
+- **Under 50%**: advise skipping, and say what to do instead.
 
 Be direct when a role is wrong for me: a title that says analytics but whose work is something else, a step down in scope, or a stack far from mine. I'd rather hear it than get a polished CV for the wrong job.
 
